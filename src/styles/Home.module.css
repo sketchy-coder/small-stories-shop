@@ -1,0 +1,307 @@
+/* 🌍 Global Styles */
+.body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e5d8c3, #f5f2ee);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* 🌟 Container */
+.container {
+  max-width: 100%;
+  margin: 0;
+  padding: 0 2rem;
+}
+
+/* 🌟 Welcome Banner */
+.welcome-banner {
+  max-width: 100%;
+  margin: 2rem auto;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #fff, #f8f5f2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.welcome-banner h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #3a2e2a;
+  margin-bottom: 0.5rem;
+}
+
+.welcome-banner p {
+  font-size: 1.1rem;
+  color: #5a4a47;
+  opacity: 0.9;
+}
+
+/* 🌟 Hero Section */
+.hero {
+  width: 100%;
+  min-height: 400px;
+  background: url("/images/wallpaper.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 0;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/images/wallpaper.jpg") center/cover no-repeat;
+  filter: brightness(0.6) contrast(1.1);
+  z-index: 1;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
+  z-index: 2;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 3;
+  max-width: 700px;
+  padding: 2rem;
+  animation: fadeInDown 1.3s ease;
+}
+
+.heroContent h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, #f9e4b7, #d4af37);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroContent p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #f2f2f2;
+  line-height: 1.6;
+}
+
+.shopBtn {
+  background: #c2a25d;
+  color: #000;
+  font-weight: 600;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.shopBtn:hover {
+  background: #a3874a;
+  transform: translateY(-3px);
+}
+
+/* 🌟 Categories */
+.categories {
+  margin: 80px 0 60px;
+}
+
+.categories h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #3a2e2a;
+  letter-spacing: 0.5px;
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.categoryCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.categoryCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.categoryImage {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.categoryCard:hover .categoryImage {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(45, 45, 45, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.categoryCard:hover .overlay {
+  opacity: 1;
+}
+
+.overlay span {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* 🌟 Products Section */
+.products {
+  margin: 60px 0;
+}
+
+.products h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+  color: #3a2e2a;
+}
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* 🌟 Common Card Style for Products & Coasters */
+/* 🌟 Common Card Style for All Products */
+.productCard,
+.specialCard {
+  background: #fff; /* ✅ consistent white */
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.productCard:hover,
+.specialCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.productCard img,
+.specialCard img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.productCard h3,
+.specialCard h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+.productCard p,
+.specialCard p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #5a4a47;
+  margin-bottom: 0.8rem;
+}
+
+
+/* 🌟 Pick Yourself Special Section */
+.specialSection {
+  margin: 60px 0;
+  text-align: center;
+  animation: fadeInUp 1.2s ease;
+}
+
+.specialSection h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #3a2e2a;
+}
+
+.sectionTagline {
+  font-size: 1rem;
+  color: #5a4a47;
+  margin-bottom: 30px;
+}
+
+.specialSection .productGrid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* ✅ wider cards */
+  gap: 2.5rem;
+}
+
+/* Upload Design Button */
+.uploadLabel {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 0.6rem 1.2rem;
+  background: #c2a25d;
+  color: #000;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.uploadLabel:hover {
+  background: #a3874a;
+  transform: translateY(-3px);
+}
+
+.uploadInput {
+  display: none;
+}
+
+
+/* ✨ Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

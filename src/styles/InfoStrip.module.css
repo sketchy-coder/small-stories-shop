@@ -1,0 +1,46 @@
+.infoStrip {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+@media (min-width: 768px) {
+  .infoStrip {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.infoCard {
+  background: #fff;
+  border: 1px solid #e5e7eb; /* light gray border */
+  border-radius: 8px;
+  text-align: center;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 180px; /* fixed square height */
+}
+
+.infoCard svg {
+  width: 48px;
+  height: 48px;
+  stroke: #f97316; /* orange color */
+  margin-bottom: 12px;
+}
+
+.infoCard h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827; /* black */
+  margin-bottom: 4px;
+}
+
+.infoCard p {
+  font-size: 14px;
+  color: #6b7280; /* gray */
+}

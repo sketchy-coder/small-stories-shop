@@ -1,0 +1,139 @@
+.chatbot {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+}
+
+/* Floating Button */
+.chatButton {
+  background: #4a2c2a; /* dark coffee */
+  color: white;
+  font-size: 22px;
+  border: none;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.chatButton:hover {
+  background: #7b4b3a;
+  transform: scale(1.05);
+}
+
+/* Chat Window */
+.chatWindow {
+  width: 320px;
+  height: 420px;
+  background: #fdfbf7; /* beige */
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  position: absolute;
+  bottom: 70px;
+  right: 0;
+}
+
+/* Slide up animation */
+.slideUp {
+  animation: slideUp 0.3s ease forwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.chatHeader {
+  background: #4a2c2a;
+  color: white;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chatHeader h3 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.closeBtn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Chat body */
+.chatBody {
+  flex: 1;
+  padding: 12px;
+  overflow-y: auto;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Messages */
+.userMsg {
+  background: #d6c1b1; /* light beige bubble */
+  padding: 8px 12px;
+  border-radius: 14px 14px 2px 14px;
+  align-self: flex-end;
+  max-width: 75%;
+  font-size: 14px;
+}
+
+.botMsg {
+  background: #eee;
+  padding: 8px 12px;
+  border-radius: 14px 14px 14px 2px;
+  align-self: flex-start;
+  max-width: 75%;
+  font-size: 14px;
+}
+
+/* Input area */
+.chatInput {
+  display: flex;
+  border-top: 1px solid #ddd;
+}
+
+.chatInput input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #f9f5f1;
+}
+
+.chatInput button {
+  background: #4a2c2a;
+  color: white;
+  border: none;
+  padding: 0 15px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.chatInput button:hover {
+  background: #7b4b3a;
+}

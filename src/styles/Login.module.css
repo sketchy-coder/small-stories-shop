@@ -1,0 +1,462 @@
+/* Background wrapper */
+.loginWrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f1e6; /* beige / light chocolate */
+  padding: 20px;
+}
+
+/* Transparent glass card */
+.loginCard {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.2); /* transparent */
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Title + subtitle */
+.loginTitle {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+  color: #3e2723; /* deep coffee */
+}
+.loginSubtitle {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: #5d4037;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.formGroup label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+  text-align: left; /* left align */
+}
+
+.formGroup input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.formGroup input:focus {
+  border-color: #a9745b; /* theme color */
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 16px 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.divider:not(:empty)::before {
+  margin-right: 10px;
+}
+.divider:not(:empty)::after {
+  margin-left: 10px;
+}
+
+/* Labels */
+.inputLabel {
+  font-size: 14px;
+  color: #4e342e;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal */
+.modal {
+  background: #fff;
+  padding: 24px 28px; /* reduced padding */
+  border-radius: 12px;
+  width: 100%;
+  max-width: 380px;   /* slightly smaller */
+  min-height: auto;   /* auto-fit content */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  text-align: center;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  border: none;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #777;
+  transition: color 0.3s;
+}
+.closeBtn:hover {
+  color: #000;
+}
+
+/* Title */
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 16px; /* less gap */
+  line-height: 1.4;
+}
+
+.coupon {
+  background: #fff3b0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #7a5c1f;
+}
+
+.input {
+  width: 100%;
+  padding: 0.85rem;
+  margin: 0.5rem 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.2s;
+}
+.input:focus {
+  border-color: #8b5e34;
+  outline: none;
+  box-shadow: 0 0 6px rgba(139, 94, 52, 0.2);
+}
+
+.loginBtn {
+  width: 100%;
+  padding: 0.9rem;
+  background: #8b5e34;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.3s;
+}
+.loginBtn:hover {
+  background: #6d4726;
+}
+
+/* Divider */
+.divider {
+  margin: 1.2rem 0;
+  position: relative;
+  text-align: center;
+}
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+  color: #888;
+  font-size: 0.85rem;
+}
+.divider::before,
+.divider::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background: #ddd;
+}
+.divider::before {
+  left: 0;
+}
+.divider::after {
+  right: 0;
+}
+
+/* Social Buttons */
+.socialButtons {
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+.socialBtn {
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 1px solid #ccc;
+}
+.google {
+  background: #fff;
+}
+.google:hover {
+  background: #f8f8f8;
+}
+.facebook {
+  background: #4267b2;
+  color: #fff;
+  border: none;
+}
+.facebook:hover {
+  background: #365899;
+}
+
+/* Guest + Signup */
+.bottomOptions {
+  margin-top: 1rem;
+}
+.skipBtn {
+  background: transparent;
+  border: none;
+  font-size: 0.95rem;
+  color: #8b5e34;
+  cursor: pointer;
+  margin-bottom: 0.8rem;
+}
+.skipBtn:hover {
+  text-decoration: underline;
+}
+.signupText {
+  font-size: 0.9rem;
+  color: #555;
+}
+.signupLink {
+  color: #8b5e34;
+  cursor: pointer;
+  font-weight: 500;
+}
+.signupLink:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+/* Input fields */
+.inputField {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #d7ccc8;
+  background: rgba(255, 255, 255, 0.8);
+  color: #3e2723;
+  outline: none;
+  font-size: 15px;
+}
+.inputField::placeholder {
+  color: #8d6e63;
+}
+.inputField:focus {
+  border-color: #a1887f;
+  background: #fff;
+}
+
+/* Options row */
+.formOptions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  font-size: 13px;
+  color: #4e342e;
+}
+.formLink {
+  color: #a0522d;
+  text-decoration: none;
+}
+.formLink:hover {
+  text-decoration: underline;
+}
+
+/* Login button */
+.loginButton {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  background: #d86f36; /* warm accent */
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.loginButton:hover {
+  background: #bf5e2e;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+  color: #8d6e63;
+  font-size: 13px;
+}
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #d7ccc8;
+}
+.divider:not(:empty)::before {
+  margin-right: 8px;
+}
+.divider:not(:empty)::after {
+  margin-left: 8px;
+}
+
+/* Social buttons */
+.socialButtons {
+  display: flex;
+  gap: 12px;
+}
+.socialButton {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d7ccc8;
+  background: rgba(255, 255, 255, 0.7);
+  color: #3e2723;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s, transform 0.1s;
+}
+.socialButton:hover {
+  background: #f5f1e6;
+  transform: scale(1.02);
+}
+
+.label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.inputField {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.inputField:focus {
+  border-color: #8b5e34;
+  outline: none;
+}
+
+/* OR Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 1.5rem 0;
+  color: #888;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider p {
+  margin: 0 10px;
+  color: #555;
+}
+
+
+/* Signup link */
+.signupText {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #4e342e;
+}
+.signupLink {
+  color: #d86f36;
+  font-weight: 600;
+  text-decoration: none;
+}
+.signupLink:hover {
+  text-decoration: underline;
+}
+
+/* Error state */
+.errorInput {
+  border: 1px solid #d32f2f !important;
+  background: #fff5f5;
+}
+
+/* Success state */
+.successInput {
+  border: 1px solid #4caf50 !important;
+  background: #f1fff5;
+}
+
+/* Error text */
+.errorText {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: -8px;
+  margin-bottom: 10px;
+}
+
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
